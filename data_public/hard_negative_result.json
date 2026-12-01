@@ -1,0 +1,50 @@
+{
+  "n_positive_verbatim": 42,
+  "n_regulations": 13,
+  "table": {
+    "否定/情态翻转": {
+      "n": 23,
+      "containment": {
+        "accepted": 23,
+        "rate_pct": 100.0
+      },
+      "containment+guard": {
+        "accepted": 13,
+        "rate_pct": 56.5
+      }
+    },
+    "主体互换": {
+      "n": 18,
+      "containment": {
+        "accepted": 18,
+        "rate_pct": 100.0
+      },
+      "containment+guard": {
+        "accepted": 18,
+        "rate_pct": 100.0
+      }
+    },
+    "数值改动": {
+      "n": 2,
+      "containment": {
+        "accepted": 2,
+        "rate_pct": 100.0
+      },
+      "containment+guard": {
+        "accepted": 0,
+        "rate_pct": 0.0
+      }
+    },
+    "错文件": {
+      "n": 126,
+      "containment": {
+        "accepted": 2,
+        "rate_pct": 1.6
+      },
+      "containment+guard": {
+        "accepted": 2,
+        "rate_pct": 1.6
+      }
+    }
+  }
+}

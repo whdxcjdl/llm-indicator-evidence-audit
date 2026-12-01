@@ -17,7 +17,12 @@ data_public/
   reader_relational_labels.csv   # 87 relational-flag pairs: de-identified reader judgments
   regen_reference_library.json   # Doubao regenerated reference library (10 records)
   regen_reference_scored.csv     # its audit result (all tier E1, verbatim)
+  hard_negative_result.json      # aggregate counts of the hard-negative check (no evidence text)
+  law_corpus_public.json         # clause corpus of the 45 regulations used by the hard-negative check
 code/                            # audit and reproduction scripts
+  hard_negatives.py              # constructed hard negatives and their acceptance counts
+  compare_statutes_with_official.py  # clause-by-clause check against the official pages
+statute_check/                   # official page snapshots, log and summary of the statute check
 prompts/
   doubao_regen_prompt.md         # the exact prompt, inputs, and run log for the regeneration
 SHA256SUMS.txt                   # checksums of every file, and of the restricted evidence file
@@ -65,6 +70,39 @@ paper and nothing more.
 Cohen's kappa and Gwet's AC1 (three-level and binary reversal, with 10,000-sample
 bootstrap intervals), the adjudicated consensus (99.0% faithful, one reversal),
 and the relational precision with Wilson intervals (87/87, strict 73/87).
+
+## Hard negatives and the statute check
+
+`code/hard_negatives.py` builds the constructed negatives of Table 9 (negation or modal
+flips, subject swaps, number changes, and wrong-file negatives) and reports how many
+each acceptance rule lets through. The clause corpus is `data_public/law_corpus_public.json`
+(3,384 clauses of 45 regulations: the national-law texts, the public clause list, and the
+13 cited regulations, with duplicates removed). The evidence strings are restricted, so
+the script is run on the local restricted file:
+
+    python code/hard_negatives.py --evidence <restricted.csv>
+
+The restricted file has an `orig_order` column, the record's position in the original
+evidence table. The wrong-file draws depend on this order: with the rows shuffled and the
+column absent, the wrong-file count falls to 0 of 126. The aggregate output is in
+`data_public/hard_negative_result.json` (counts only).
+
+Result on the 42 verbatim records (accepted / total):
+
+| Negative type | Containment | Containment + token guard |
+|---|---|---|
+| Negation / modal flip (23) | 23 | 13 |
+| Subject swap (18) | 18 | 18 |
+| Number change (2) | 2 | 0 |
+| Wrong file (126) | 2 | 2 |
+
+These match Table 9 of the paper.
+
+`code/compare_statutes_with_official.py` compares every clause of the Work Safety Law
+and the Nuclear Safety Law with the official publication pages. The pages and the log
+are in `statute_check/`: 119/119 and 94/94 clauses appear verbatim on the page after
+NFKC and whitespace normalisation. The check tests only that the archive does not
+differ from the page, not that the page is fully archived.
 
 ## Generation provenance
 
