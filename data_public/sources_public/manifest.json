@@ -1,0 +1,119 @@
+[
+ {
+  "source_doc": "电力监控系统安全防护规定",
+  "url": "https://zfxxgk.ndrc.gov.cn/web/iteminfo.jsp?id=20457",
+  "ok": true,
+  "status": 200,
+  "n_chars": 5426,
+  "n_clauses": 37,
+  "file": "dataset_sci1\\sources_public\\电力监控系统安全防护规定.json"
+ },
+ {
+  "source_doc": "电力建设工程施工安全监督管理办法",
+  "url": "https://zjb.nea.gov.cn/xxgk/zcfg/202309/t20230914_75933.html",
+  "ok": true,
+  "status": 200,
+  "n_chars": 8312,
+  "n_clauses": 53,
+  "file": "dataset_sci1\\sources_public\\电力建设工程施工安全监督管理办法.json"
+ },
+ {
+  "source_doc": "电力行业网络安全管理办法",
+  "url": "https://www.gov.cn/gongbao/content/2023/content_5738954.htm",
+  "ok": true,
+  "status": 200,
+  "n_chars": 5582,
+  "n_clauses": 35,
+  "file": "dataset_sci1\\sources_public\\电力行业网络安全管理办法.json"
+ },
+ {
+  "source_doc": "电力安全生产监督管理办法",
+  "url": "https://www.gov.cn/gongbao/content/2015/content_2856656.htm",
+  "ok": true,
+  "status": 200,
+  "n_chars": 5195,
+  "n_clauses": 41,
+  "file": "dataset_sci1\\sources_public\\电力安全生产监督管理办法.json"
+ },
+ {
+  "source_doc": "国务院安委会办公室关于实施遏制重特大事故工作指南构建双重预防机制的意见",
+  "url": "https://nyj.jining.gov.cn/art/2016/10/12/art_4090_216268.html",
+  "ok": true,
+  "status": 200,
+  "n_chars": 5482,
+  "n_clauses": 1,
+  "file": "dataset_sci1\\sources_public\\国务院安委会办公室关于实施遏制重特大事故工作指南构建双重预防机制的意见.json"
+ },
+ {
+  "source_doc": "电力可靠性管理办法（暂行）",
+  "url": "https://zfxxgk.ndrc.gov.cn/web/iteminfo.jsp?id=18793",
+  "ok": true,
+  "status": 200,
+  "n_chars": 7953,
+  "n_clauses": 65,
+  "file": "dataset_sci1\\sources_public\\电力可靠性管理办法（暂行）.json"
+ },
+ {
+  "source_doc": "电力企业应急能力建设评估管理办法",
+  "url": "http://zfxxgk.nea.gov.cn/2020-12/01/c_139618463.htm",
+  "ok": true,
+  "status": 200,
+  "n_chars": 2931,
+  "n_clauses": 23,
+  "file": "dataset_sci1\\sources_public\\电力企业应急能力建设评估管理办法.json"
+ },
+ {
+  "source_doc": "安全生产培训管理办法",
+  "url": "https://www.mem.gov.cn/gk/gwgg/xgxywj/201505/t20150529_237959.shtml",
+  "ok": true,
+  "status": 200,
+  "n_chars": 6728,
+  "n_clauses": 39,
+  "file": "dataset_sci1\\sources_public\\安全生产培训管理办法.json"
+ },
+ {
+  "source_doc": "水库大坝安全管理条例",
+  "url": "http://www.mwr.gov.cn/zw/zcfg/xzfghfgxwj/202603/t20260318_2104977.html",
+  "ok": true,
+  "status": 200,
+  "n_chars": 4676,
+  "n_clauses": 34,
+  "file": "dataset_sci1\\sources_public\\水库大坝安全管理条例.json"
+ },
+ {
+  "source_doc": "核动力厂管理体系安全规定",
+  "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk02/202101/t20210104_815858.html",
+  "ok": true,
+  "status": 200,
+  "n_chars": 11303,
+  "n_clauses": 48,
+  "file": "dataset_sci1\\sources_public\\核动力厂管理体系安全规定.json"
+ },
+ {
+  "source_doc": "中央企业安全生产监督管理办法",
+  "url": "http://www.sasac.gov.cn/n2588035/c29970110/content.html",
+  "ok": true,
+  "status": 200,
+  "n_chars": 10573,
+  "n_clauses": 51,
+  "file": "dataset_sci1\\sources_public\\中央企业安全生产监督管理办法.json"
+ },
+ {
+  "source_doc": "中华人民共和国安全生产法",
+  "url": "https://www.samr.gov.cn/tzsbj/zcfg/flfg/art/2021/art_d8ec5ba871464b49bfd0a0275bb57756.html",
+  "ok": true,
+  "status": "archived",
+  "n_chars": 18929,
+  "n_clauses": 119,
+  "file": "dataset_sci1\\sources_public\\中华人民共和国安全生产法.json"
+ },
+ {
+  "source_doc": "中华人民共和国核安全法",
+  "url": "http://www.npc.gov.cn/zgrdw/npc/xinwen/2017-09/01/content_2027930.htm",
+  "ok": true,
+  "status": "archived",
+  "n_chars": 12220,
+  "n_clauses": 94,
+  "file": "dataset_sci1\\sources_public\\中华人民共和国核安全法.json"
+ }
+]

@@ -1,0 +1,13 @@
+# Never commit restricted / private data under any name
+*RESTRICTED*
+*PRIVATE*
+_private_do_not_release/
+id_map*.csv
+*_evidence_*.csv
+
+# Python / OS junk
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
