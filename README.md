@@ -5,7 +5,7 @@ Indicators Against Their Cited Regulations: String-Level Locatability and
 Cross-Record Constraints*. It lets the audit be re-run and every number in the
 paper be re-derived, while the confidential engineering data stay protected.
 
-DOI: `[Zenodo DOI inserted on release]`  ·  Source: `https://github.com/whdxcjdl/llm-indicator-evidence-audit`
+DOI: https://doi.org/10.5281/zenodo.24734839  ·  Source: `https://github.com/whdxcjdl/llm-indicator-evidence-audit`
 
 ## What is here
 
